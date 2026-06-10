@@ -211,16 +211,6 @@ SELECT * FROM feedback_db.user_feedback;
 
 ---
 
-## 📌 Future Improvements
-
-- [ ] Move DB credentials to **AWS Secrets Manager** or environment variables
-- [ ] Add **HTTPS** support with SSL/TLS
-- [ ] Use **RDS (MySQL)** instead of a self-managed DB EC2
-- [ ] Add an **Application Load Balancer** for scalability
-- [ ] Add input sanitization and CSRF protection on the form
-
----
-
 ## 👨‍💻 Author: Parth Biswas
 
   GitHub: [@ParthBiswas](https://github.com/ParthBiswas)
