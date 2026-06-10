@@ -202,14 +202,6 @@ SELECT * FROM feedback_db.user_feedback;
 
 ---
 
-## ⚠️ Important Security Reminders
-
-- **Never commit real credentials** to GitHub. The password in `index.php` is a placeholder — use environment variables or AWS Secrets Manager in production.
-- Restrict SSH access to **your IP only**, not `0.0.0.0/0`.
-- The DB server should **never** have a public IP.
-- Consider enabling **HTTPS** using a free SSL certificate (Let's Encrypt / AWS Certificate Manager).
-
----
 
 ## 👨‍💻 Author: Parth Biswas
 
